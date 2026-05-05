@@ -1,7 +1,3 @@
-# 💫 About Me
-
-🔭 **Currently Exploring -**  DevOps | Python.<br><br>👯 **Love talking about -**  System Design<br>
-
 *Let's build something great!*
 
 ---
